@@ -1,0 +1,70 @@
+import type { TimelineMilestone } from '../types';
+
+export const timelineData: TimelineMilestone[] = [
+  // --- PERIODE 2024/2025 ---
+  {
+    id: 'tl-1',
+    period: '2024/2025',
+    year: '2024',
+    stepNumber: '01',
+    title: 'Goes To Class 2024',
+    category: 'Sosialisasi & Edukasi',
+    summary: 'Pengenalan awal organisasi PIK-R, fungsi konselor sebaya, dan safe space bagi siswa di ruang kelas.',
+    badgeColor: 'bg-indigo-100 text-indigo-700 border-indigo-200',
+  },
+  {
+    id: 'tl-2',
+    period: '2024/2025',
+    year: '2024',
+    stepNumber: '02',
+    title: 'Study Banding SMAN 99 × SMK JP 1',
+    category: 'Pengembangan & Kolaborasi',
+    summary: 'Study Banding resmi: Sharing Ideas, Growing Together! Kolaborasi inspiratif PIK-R SMAN 99 Jakarta dan SMK Jakarta Pusat 1.',
+    badgeColor: 'bg-blue-100 text-blue-700 border-blue-200',
+    isHighlight: true,
+  },
+  {
+    id: 'tl-3',
+    period: '2024/2025',
+    year: '2025',
+    stepNumber: '03',
+    title: 'Speak Up Day 2025',
+    category: 'Program Kerja Lintas Sekolah',
+    summary: 'Flagship Event: Ruang aspirasi dan ekspresi positif ratusan remaja dari 8 sekolah mitra.',
+    badgeColor: 'bg-purple-100 text-purple-700 border-purple-200',
+    isHighlight: true,
+  },
+
+  // --- PERIODE 2025/2026 ---
+  {
+    id: 'tl-4',
+    period: '2025/2026',
+    year: '2025',
+    stepNumber: '04',
+    title: 'Goes To Class 2025',
+    category: 'Edukasi & Sosialisasi',
+    summary: 'Evolusi program kelas dengan modul gamifikasi interaktif dan edukasi manajemen stres remaja.',
+    badgeColor: 'bg-blue-100 text-blue-700 border-blue-200',
+  },
+  {
+    id: 'tl-5',
+    period: '2025/2026',
+    year: '2025',
+    stepNumber: '05',
+    title: 'Sekolah Bersinar',
+    category: 'Edukasi & Lingkungan Sekolah',
+    summary: 'Aksi nyata menciptakan lingkungan sekolah ramah anak, bersih, positif, dan penuh apresiasi.',
+    badgeColor: 'bg-emerald-100 text-emerald-700 border-emerald-200',
+  },
+  {
+    id: 'tl-6',
+    period: '2025/2026',
+    year: '2026',
+    stepNumber: '06',
+    title: 'PIK-R × OSIS',
+    category: 'Kolaborasi Organisasi',
+    summary: 'Sinergi antarorganisasi untuk menghadirkan konseling, podcast siswa, dan program akbar terpadu.',
+    badgeColor: 'bg-sky-100 text-sky-700 border-sky-200',
+    isHighlight: true,
+  },
+];
